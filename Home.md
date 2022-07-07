@@ -143,32 +143,80 @@ DETERMINANTE CARACTERISTICO
 ![image](https://user-images.githubusercontent.com/105681693/177832374-98af7e3d-cac7-433d-b4ee-9c83959d390d.png)
 ![image](https://user-images.githubusercontent.com/105681693/177832457-cef81c2b-a5aa-4882-a4f8-7db38a6871aa.png)
 
-
-
-
-
-
-
-
-
-
-
-
 ### Capítulo 10:
+
+![image](https://user-images.githubusercontent.com/105681693/177832980-64082f47-aa89-43e9-801e-0fd2f4eee830.png)
+
+
+B = φ/ A
+
+B = 1500 µ Wb / 0.5 m^2
+
+B = 3000 µ Wb/ m^2 = 3000µT
+
+![image](https://user-images.githubusercontent.com/105681693/177833060-5f830609-ef5f-4d07-aef8-c5db293c1a51.png)
+
+
+10^4 G = 1T
+
+(0.6 G) (1T/10^4 G)
+
+60µ T
+
+![image](https://user-images.githubusercontent.com/105681693/177833114-937f3258-d050-40e7-b111-2e97d2f67ba1.png)
+
+Gira 90 grados.
+
+![image](https://user-images.githubusercontent.com/105681693/177833151-6aeac896-37b6-42b1-86ed-0ca0195cc973.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833165-a571e4ca-d64d-46d2-a8c4-1df85d4a8efd.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833182-db95523a-508a-4689-9137-80d47cba23b1.png)
+
+Cuando se activa un solenoide, su émbolo se retrae.
+
+![image](https://user-images.githubusercontent.com/105681693/177833207-5872a306-7c49-4290-88e0-d3020b83c659.png)
+![image](https://user-images.githubusercontent.com/105681693/177833219-3df85055-d44c-4d5c-b9e3-8d65eae72af9.png)
+
+La flecha conecta los 9 V al pin 2 encendiendo la lámpara 2 y apagando la lámpara 1.
+
+![image](https://user-images.githubusercontent.com/105681693/177833266-0f797c58-5c26-4506-a8d5-4c9f478e1ea5.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833276-215a00e7-0171-4dca-8ea0-67139f2361e6.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833397-e9485721-5f84-4601-b225-dcdb590765d4.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833486-9bfb3244-f6e7-4342-887f-6b5ae78bfa69.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833538-765010b6-36fc-4f87-ba68-223bfd05c585.png)
+
+El voltaje inducido se duplica junto con la taza magnética de flujo.
+
+![image](https://user-images.githubusercontent.com/105681693/177833773-81a2dc9b-5451-49c8-a5d5-d2a95c10998b.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833831-399493f1-5d64-4527-9d5c-d8875f94924e.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177833863-04f33d3e-804d-46fb-a2f1-1cc3f7cea292.png)
+
+No existe un cambio en el campo, por tanto tampoco existirá un voltaje.
+
+![image](https://user-images.githubusercontent.com/105681693/177834002-1264e84e-3d2a-451a-8dbc-56e067be916d.png)
+
+![image](https://user-images.githubusercontent.com/105681693/177834052-6d6b171e-446b-45cc-b244-617393d4a8df.png)
 
 
 ## Conclusiones:
-- 
-- 
+- Aprendimos lo que son las ramas, lazos & nodos en un circuito junto con ejercicios propuestos.
+- Aprendimos la Ley de Faraday y su importancia con el electromagnetismo
 
 ## Recomendaciones:
-- 
-- 
+- Practicar en circuitos básicos la distinción de ramas, lazos y nodos para no perder el conocimiento adquirido
+- Usar la ley de faraday en circuitos con electromagnetismo, así retendremos la información puesta.
 
 ## Bibliografía:
 
 - https://www.canva.com/design/DAFFs5cPyGs/JSb7uOT-4Rcsh_Mbds8P-g/edit?layoutQuery=mapa+conceptual
-- 
+
 - file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
 
