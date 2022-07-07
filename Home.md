@@ -29,7 +29,7 @@
 
 ## Bibliografía:
 
-- 
+- https://www.canva.com/design/DAFFs5cPyGs/JSb7uOT-4Rcsh_Mbds8P-g/edit?layoutQuery=mapa+conceptual
 - 
 - file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
